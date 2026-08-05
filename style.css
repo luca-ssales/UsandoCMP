@@ -1,12 +1,12 @@
 /* CSS Reset & Variables */
 :root {
-    --bg-dark: #12020d;
-    --card-bg: rgba(32, 6, 26, 0.75);
-    --card-border: rgba(255, 0, 127, 0.2);
-    --text-primary: #fff0f7;
-    --text-secondary: #f472b6;
-    --accent-gradient: linear-gradient(135deg, #ff007f 0%, #ff1493 50%, #ec4899 100%);
-    --accent-glow: rgba(255, 0, 127, 0.6);
+    --bg-dark: #090d16;
+    --card-bg: rgba(18, 24, 38, 0.65);
+    --card-border: rgba(255, 255, 255, 0.08);
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --accent-gradient: linear-gradient(135deg, #06b6d4 0%, #10b981 50%, #3b82f6 100%);
+    --accent-glow: rgba(6, 182, 212, 0.45);
     --success-color: #10b981;
     --warning-color: #f59e0b;
     --font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -33,9 +33,9 @@ body {
 /* Dynamic Ambient Background */
 .background-glow {
     position: absolute;
-    width: 650px;
-    height: 650px;
-    background: radial-gradient(circle, rgba(255, 0, 127, 0.45) 0%, rgba(255, 20, 147, 0.25) 45%, transparent 70%);
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(99, 102, 241, 0.25) 0%, rgba(168, 85, 247, 0.15) 40%, transparent 70%);
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
@@ -227,7 +227,7 @@ body {
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
     border: 1px solid rgba(255, 255, 255, 0.12);
-    border-left: 4px solid #ff007f;
+    border-left: 4px solid #06b6d4;
     border-radius: 14px;
     padding: 16px 20px;
     color: var(--text-primary);
@@ -267,13 +267,13 @@ body {
 }
 
 .toast-icon-wrapper {
-    background: rgba(255, 0, 127, 0.2);
+    background: rgba(6, 182, 212, 0.15);
     border-radius: 10px;
     padding: 8px;
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #ff69b4;
+    color: #22d3ee;
     flex-shrink: 0;
 }
 
